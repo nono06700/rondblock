@@ -1,0 +1,16 @@
+{
+  "name": "rondcraft",
+  "version": "1.0.0",
+  "description": "RondCraft - Minecraft-like multijoueur temps reel avec des rondins a la place des blocs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

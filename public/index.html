@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>RondCraft</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="style.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="crosshair">+</div>
+
+  <div id="hud">
+    <div id="health">❤️ 100</div>
+    <div id="tool">⛏️ Pioche</div>
+  </div>
+
+  <div id="hint">
+    Clique pour jouer &bull; ZQSD/WASD pour bouger &bull; Espace pour sauter<br/>
+    1 = Pioche (miner) &bull; 2 = Epee (combattre) &bull; Clic gauche = miner/attaquer &bull; Clic droit = construire &bull; Entree = chat
+  </div>
+
+  <div id="chatlog"></div>
+  <input id="chatinput" type="text" maxlength="200" placeholder="Message..." />
+
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script type="module" src="client.js"></script>
+</body>
+</html>
